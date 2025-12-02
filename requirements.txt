@@ -1,0 +1,7 @@
+Django==3.2
+numpy
+pandas
+scikit-learn==1.2.2
+joblib
+whitenoise
+gunicorn
